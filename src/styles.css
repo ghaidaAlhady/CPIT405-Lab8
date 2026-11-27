@@ -1,0 +1,200 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f5f4;
+  color: #222;
+}
+
+/* Navigation bar */
+.navbar {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background-color: #42635c;
+}
+
+.navlink {
+  display: inline-block;
+  padding: 12px 16px;
+  background-color: #d5e3dd;
+  color: #222;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navlink:hover {
+  background-color: #b4cec3;
+}
+
+.navlink.active {
+  background-color: #a4c3b5;
+}
+
+/* Main page */
+.page {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 420px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: white;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin: 15px 0 30px;
+}
+
+/* Input fields */
+.field {
+  margin-bottom: 12px;
+}
+
+.field label {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.field input:focus {
+  outline: 2px solid #8eb5a6;
+}
+
+/* Shorten button */
+.actions {
+  text-align: center;
+  margin: 20px 0;
+}
+
+button {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.shorten-button {
+  background-color: #427e6a;
+  color: white;
+  border: none;
+  padding: 11px 25px;
+  border-radius: 5px;
+}
+
+.shorten-button:hover {
+  background-color: #305e4e;
+}
+
+.shorten-button:disabled {
+  opacity: 0.6;
+}
+
+/* Short URL result */
+.result h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.result-box {
+  min-height: 43px;
+  padding: 12px;
+  background-color: #edf3ef;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.result-box a {
+  color: #305e4e;
+  font-weight: bold;
+}
+
+.placeholder {
+  color: #777;
+  font-size: 16px;
+}
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.error {
+  background-color: #fff0f0;
+  color: #a12c2c;
+}
+
+/* Copy button */
+.copy-button {
+  display: block;
+  margin: 15px auto;
+  padding: 9px 18px;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.copy-button:hover {
+  background-color: #edf3ef;
+}
+
+/* Note */
+.note {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* About page */
+.about-page {
+  line-height: 1.6;
+}
+
+.about-page h1 {
+  margin-bottom: 24px;
+}
+
+.about-page p {
+  max-width: 780px;
+  margin: 0 auto 15px;
+  font-size: 18px;
+}
+
+/* Small screens */
+@media (max-width: 650px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .page {
+    padding: 20px 15px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .field label,
+  .result h2 {
+    font-size: 17px;
+  }
+
+  .result-box {
+    font-size: 15px;
+  }
+}
